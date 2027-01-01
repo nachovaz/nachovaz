@@ -1,6 +1,7 @@
-<p align: center>
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&pause=1000&color=0D9488&center=true&vCenter=true&repeat=false&width=435&lines=NACHO+V%C3%81ZQUEZ" alt="Typing SVG" /></a>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?lines=You+are+using+dark+mode&color=FFFFFF" />
+  <img src="https://readme-typing-svg.demolab.com/?lines=You+are+using+light+mode&color=000000" />
+</picture>
 
 
 # 💫 About Me:

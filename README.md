@@ -1,3 +1,6 @@
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&pause=1000&color=0D9488&center=true&vCenter=true&repeat=false&width=435&lines=NACHO+V%C3%81ZQUEZ)](https://git.io/typing-svg)
+
+
 # 💫 About Me:
 Currently working on personal projects<br>Looking to collaborate with cool ppl on the internet<br>Junior with little experience, appreciate help ^^<br>Currently learning Typescript, React, agentic workflows and... almost everything<br>
 

@@ -1,5 +1,5 @@
 <p align: center>
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&pause=1000&color=0D9488&center=true&vCenter=true&repeat=false&width=435&lines=NACHO+V%C3%81ZQUEZ)](https://git.io/typing-svg)
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&pause=1000&color=0D9488&center=true&vCenter=true&repeat=false&width=435&lines=NACHO+V%C3%81ZQUEZ" alt="Typing SVG" /></a>
 </p>
 
 
